@@ -1,0 +1,26 @@
+body {
+    background: linear-gradient(135deg, #00feba, #5b548a);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+.card {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+    color: white;
+    width: 300px;
+}
+input {
+    border: none; outline: none; padding: 10px;
+    border-radius: 20px; width: 70%;
+}
+button {
+    border: none; padding: 10px; border-radius: 50%;
+    cursor: pointer; background: #ebfffc;
+}
